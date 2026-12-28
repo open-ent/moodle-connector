@@ -35,7 +35,9 @@
 
     <properties>
         <entCoreVersion>6.16.14-patched</entCoreVersion>
-        <entCoreLibsVersion>6.16.8-patched</entCoreLibsVersion>
+        <!-- Alignée sur entCoreVersion : un même jar ne doit pas mêler deux versions d'entcore
+             (ex. common et broker-* embarqués en 6.16.8-patched alors que le socle est en 6.16.14-patched). -->
+        <entCoreLibsVersion>6.16.14-patched</entCoreLibsVersion>
         <vertxCronTimerVersion>3.0-SNAPSHOT</vertxCronTimerVersion>
     </properties>
 
